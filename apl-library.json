@@ -1,20 +1,20 @@
 {
-  "name": "agentspecs",
-  "package": "agentspecs",
-  "version": "1.0.0",
-  "title": "مكتبة agentspecs — مكتبة agentspecs للغة APL للغة APL",
-  "description": "مكتبة agentspecs للغة APL. كلمات عربية للغة APL تلف حزمة agentspecs.",
-  "entry": "agentspecs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "agentspecs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "agentspecs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-agentspecs"
+ "name": "agentspecs",
+ "package": "agentspecs",
+ "version": "1.0.0",
+ "title": "مكتبة agentspecs للغة APL",
+ "description": "مكتبة agentspecs للغة APL. كلمات عربية للغة APL تلف حزمة agentspecs.",
+ "entry": "agentspecs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "agentspecs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "agentspecs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-agentspecs"
 }
