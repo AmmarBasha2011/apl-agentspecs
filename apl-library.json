@@ -3,7 +3,7 @@
  "package": "agentspecs",
  "version": "1.0.0",
  "title": "مكتبة agentspecs للغة APL",
- "description": "مكتبة agentspecs للغة APL. كلمات عربية للغة APL تلف حزمة agentspecs.",
+ "description": "تعريف وكلاء الذكاء الاصطناعي بأسماء عربية: أفعال الوكيل وامتدادات A2A.",
  "entry": "agentspecs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
